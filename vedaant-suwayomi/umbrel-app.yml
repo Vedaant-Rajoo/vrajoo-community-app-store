@@ -29,7 +29,7 @@ name: Suwayomi
 tagline: Self-hosted manga reader that runs Mihon (Tachiyomi) extensions
 icon: https://raw.githubusercontent.com/Suwayomi/Suwayomi-Server/master/server/src/main/resources/icon/faviconlogo.png
 category: media
-version: "2.4.2366-beta.1"
+version: "2.4.2373"
 port: 4568
 description: >-
   Suwayomi is a free and open source manga reader server that runs the same extensions as Mihon (Tachiyomi), so you get the same sources on your own server.
@@ -56,10 +56,10 @@ repo: https://github.com/Suwayomi/Suwayomi-Server
 support: https://github.com/Suwayomi/Suwayomi-Server/issues
 gallery: []
 releaseNotes: >-
-  The login mode, username and password you set in Suwayomi's own settings are now kept when the app restarts.
+  Security update that requires a CSRF cookie on form submissions, updates the bundled JRE to resolve Java4Shell, and uses random URLs for temporary files, along with a launcher version fix.
 
 
-  Full release notes can be found at https://github.com/Suwayomi/Suwayomi-Server/releases/tag/v2.4.2366
+  Full release notes can be found at https://github.com/Suwayomi/Suwayomi-Server/releases/tag/v2.4.2373
 dependencies: []
 permissions:
   - STORAGE_DOWNLOADS
