@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   app:
-    image: ghcr.io/bookorbit/bookorbit:3.8.0@sha256:d318f7732f6f6330312e2c5f854f7899f858b54cc4b18a13cde1f43b5bea0515
+    image: ghcr.io/bookorbit/bookorbit:3.12.0@sha256:c0f918854cfe3c19f2e7f0480e38ddadb0a577d182c902ecc7f0dffc0e634a92
     restart: on-failure
     init: true
     environment:
@@ -26,6 +26,7 @@ services:
       EMAIL_ENCRYPTION_KEY: ${APP_VEDAANT_BOOKORBIT_EMAIL_ENCRYPTION_KEY}
       MIGRATION_ENCRYPTION_KEY: ${APP_VEDAANT_BOOKORBIT_MIGRATION_ENCRYPTION_KEY}
       BOOK_REQUEST_ENCRYPTION_KEY: ${APP_VEDAANT_BOOKORBIT_BOOK_REQUEST_ENCRYPTION_KEY}
+      AI_ENCRYPTION_KEY: ${APP_VEDAANT_BOOKORBIT_AI_ENCRYPTION_KEY}
       # Shown in the umbrelOS UI as the app password; enter it in the first-run setup wizard.
       SETUP_BOOTSTRAP_TOKEN: ${APP_PASSWORD}
       APP_URL: http://${DEVICE_DOMAIN_NAME}:6061

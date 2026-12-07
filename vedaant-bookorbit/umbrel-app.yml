@@ -11,7 +11,7 @@ name: BookOrbit
 tagline: Your self-hosted library for ebooks, comics and audiobooks
 icon: https://raw.githubusercontent.com/bookorbit/bookorbit/main/docs/images/bookorbit-icon.png
 category: files
-version: "3.8.0"
+version: "3.12.0"
 port: 6061
 description: >-
   BookOrbit is a self-hosted library and reading platform for ebooks, PDFs, audiobooks, and comics. It is the successor to BookLore.
@@ -38,13 +38,13 @@ gallery:
   - https://raw.githubusercontent.com/bookorbit/bookorbit/main/docs/images/ios-app-gallery.webp
   - https://raw.githubusercontent.com/bookorbit/bookorbit/main/docs/images/koreader-plugin-preview.webp
 releaseNotes: >-
-  Adds API keys for scripts, integrations and automations, so they can use the BookOrbit API without your account credentials.
+  Share, export and import story guides across copies and servers, queue story guides and read-alouds in batches from the library, import highlights and notes from CSV or JSON, compare release covers and narrators, reset achievements from a chosen date, and use {volume} in naming patterns.
 
 
-  Also includes everything from 3.7.0: merge duplicate books and link ebook and audiobook editions, set reading status for many books at once, square cover grids for smart scopes and collections, and rTorrent as a Book Requests download client.
+  Also includes everything from 3.9.0 through 3.11.0: connect your own AI provider (now with an auto-generated AI encryption key), Library Dock per library, a unified Jobs page, grouped book editions, half-star ratings, read-only libraries on network shares, notes on comic and DjVu pages, upload-to-fulfill book requests, and major iOS and Apple Watch updates.
 
 
-  Full release notes can be found at https://github.com/bookorbit/bookorbit/releases/tag/v3.8.0
+  Full release notes can be found at https://github.com/bookorbit/bookorbit/releases/tag/v3.12.0
 dependencies: []
 permissions:
   - STORAGE_DOWNLOADS
