@@ -11,7 +11,7 @@ name: BookOrbit
 tagline: Your self-hosted library for ebooks, comics and audiobooks
 icon: https://raw.githubusercontent.com/bookorbit/bookorbit/main/docs/images/bookorbit-icon.png
 category: files
-version: "3.12.0"
+version: "3.13.0"
 port: 6061
 description: >-
   BookOrbit is a self-hosted library and reading platform for ebooks, PDFs, audiobooks, and comics. It is the successor to BookLore.
@@ -38,13 +38,13 @@ gallery:
   - https://raw.githubusercontent.com/bookorbit/bookorbit/main/docs/images/ios-app-gallery.webp
   - https://raw.githubusercontent.com/bookorbit/bookorbit/main/docs/images/koreader-plugin-preview.webp
 releaseNotes: >-
-  Share, export and import story guides across copies and servers, queue story guides and read-alouds in batches from the library, import highlights and notes from CSV or JSON, compare release covers and narrators, reset achievements from a chosen date, and use {volume} in naming patterns.
+  Adds the official BookOrbit Android app on Google Play, dedicated Magazines support ordered by issue date, CAWPILE ratings with Smart Scope filters, a rebuilt customizable dashboard, new My Reading and Library Stats pages, PDF page bookmarks, a redesigned notifications panel, story guide summaries on book pages, and a new galaxy wordmark.
 
 
-  Also includes everything from 3.9.0 through 3.11.0: connect your own AI provider (now with an auto-generated AI encryption key), Library Dock per library, a unified Jobs page, grouped book editions, half-star ratings, read-only libraries on network shares, notes on comic and DjVu pages, upload-to-fulfill book requests, and major iOS and Apple Watch updates.
+  Also includes Obsidian vault sync, BnF metadata lookup, typed Q&A in reading help, and security fixes for cover decoding and IPv6 checks.
 
 
-  Full release notes can be found at https://github.com/bookorbit/bookorbit/releases/tag/v3.12.0
+  Full release notes can be found at https://github.com/bookorbit/bookorbit/releases/tag/v3.13.0
 dependencies: []
 permissions:
   - STORAGE_DOWNLOADS
